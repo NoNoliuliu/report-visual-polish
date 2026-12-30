@@ -1,0 +1,6 @@
+interface:
+  display_name: "数据汇报视觉打磨"
+  short_description: "去除 HTML 数据看板与汇报 PPT 的 AI 模板味与文案冗余，提供两套看板预设与量化自查"
+  default_prompt: "使用 $report-visual-polish 按清爽功能风或暖纸简报风（及对应 PPT 规范）设计或审查当前作品，严控文案字数不自造冗余总结段，满足禁绿配色、字重、对比度与移动端热区底线并输出优化后的最终版本。"
+policy:
+  allow_implicit_invocation: true
